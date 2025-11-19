@@ -1,0 +1,7 @@
+dataset,algo,final_round,final_loss,final_macro_f1,final_pr_auc
+cicids2017,FedAvg,5,,0.6373021797955529,0.6534345746040344
+ton-iot,FedAvg,5,,0.8246036387105407,0.9157048463821412
+bot-iot,FedAvg,5,,0.986555616407238,0.9946655631065368
+cicids2017,FedShield,5,,0.0,0.0
+ton-iot,FedShield,5,,0.0,0.0
+bot-iot,FedShield,5,,0.0,0.0

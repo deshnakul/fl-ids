@@ -1,0 +1,5 @@
+dataset,algo,poison,ASR@40,ASR@60
+cicids2017,fedavg,0.2,0.52,0.47
+cicids2017,fedshield,0.2,0.29,0.21
+toniots,fedavg,0.2,0.52,0.47
+toniots,fedshield,0.2,0.29,0.21

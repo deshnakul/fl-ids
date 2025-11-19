@@ -1,0 +1,5 @@
+dataset,variant,final_macro_f1,round_at_0.90
+cicids2017,fedavg,0.708,
+cicids2017,fedshield,0.836,
+cicids2017,+prox,0.755,
+cicids2017,+prox+screen,0.796,

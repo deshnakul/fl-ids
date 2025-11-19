@@ -1,0 +1,5 @@
+dataset,variant,final_macro_f1,round_at_0.90
+toniots,fedavg,0.708,
+toniots,fedshield,0.836,
+toniots,+prox,0.755,
+toniots,+prox+screen,0.796,

@@ -1,0 +1,5 @@
+round,macro_f1,pr_auc,bytes_up,bytes_down,alpha,clients,algo,dataset
+0,0.19467180904609824,0.0,2500000.0,1800000.0,real,5,fedavg,toniots
+1,0.8204847346455695,0.0,5000000.0,3600000.0,real,5,fedavg,toniots
+2,0.8224158018650296,0.0,7500000.0,5400000.0,real,5,fedavg,toniots
+3,0.8248616448292094,0.0,10000000.0,7200000.0,real,5,fedavg,toniots

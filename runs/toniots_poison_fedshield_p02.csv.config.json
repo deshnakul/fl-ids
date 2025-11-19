@@ -1,0 +1,8 @@
+{
+  "algo": "fedshield",
+  "clients": 10,
+  "alpha": "0.1",
+  "dataset": "toniots",
+  "poison": 0.2,
+  "attack": "label-flip"
+}

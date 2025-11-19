@@ -1,0 +1,6 @@
+{
+  "variant": "+prox",
+  "clients": 10,
+  "alpha": "0.1",
+  "dataset": "toniots"
+}

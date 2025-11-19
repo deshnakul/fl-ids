@@ -1,0 +1,5 @@
+{
+  "algo": "fedavg",
+  "clients": 5,
+  "dataset": "cicids2017"
+}

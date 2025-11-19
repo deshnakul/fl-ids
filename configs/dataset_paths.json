@@ -1,0 +1,42 @@
+{
+  "cicids2017": {
+    "train": "/home/nakul/research/datasets/processed/CICIDS2017_multiclass.parquet",
+    "test":  "/home/nakul/research/datasets/processed/CICIDS2017_multiclass.parquet"
+  },
+  "toniots": {
+    "train": "/home/nakul/research/datasets/processed/ToNIoT_Train_multiclass.parquet",
+    "test":  "/home/nakul/research/datasets/processed/ToNIoT_Test_multiclass.parquet"
+  },
+  "bot-iot": {
+    "train": "/home/nakul/research/datasets/processed/BoTIoT_multiclass.parquet",
+    "test":  "/home/nakul/research/datasets/processed/BoTIoT_multiclass.parquet"
+  },
+  "edgeiiot_ml": {
+    "train": "/home/nakul/research/datasets/processed/EdgeIIoT_ML_multiclass.parquet",
+    "test":  "/home/nakul/research/datasets/processed/EdgeIIoT_ML_multiclass.parquet"
+  },
+  "edgeiiot_dnn": {
+    "train": "/home/nakul/research/datasets/processed/EdgeIIoT_DNN_multiclass.parquet",
+    "test":  "/home/nakul/research/datasets/processed/EdgeIIoT_DNN_multiclass.parquet"
+  },
+  "cicids2017_bin": {
+    "train": "/home/nakul/research/datasets/processed/CICIDS2017_binary.parquet",
+    "test":  "/home/nakul/research/datasets/processed/CICIDS2017_binary.parquet"
+  },
+  "toniots_bin": {
+    "train": "/home/nakul/research/datasets/processed/ToNIoT_Train_binary.parquet",
+    "test":  "/home/nakul/research/datasets/processed/ToNIoT_Test_binary.parquet"
+  },
+  "bot-iot_bin": {
+    "train": "/home/nakul/research/datasets/processed/BoTIoT_binary.parquet",
+    "test":  "/home/nakul/research/datasets/processed/BoTIoT_binary.parquet"
+  },
+  "edgeiiot_ml_bin": {
+    "train": "/home/nakul/research/datasets/processed/EdgeIIoT_ML_binary.parquet",
+    "test":  "/home/nakul/research/datasets/processed/EdgeIIoT_ML_binary.parquet"
+  },
+  "edgeiiot_dnn_bin": {
+    "train": "/home/nakul/research/datasets/processed/EdgeIIoT_DNN_binary.parquet",
+    "test":  "/home/nakul/research/datasets/processed/EdgeIIoT_DNN_binary.parquet"
+  }
+}

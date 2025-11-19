@@ -1,0 +1,7 @@
+round,macro_f1,pr_auc,bytes_up,bytes_down,alpha,clients,algo,dataset
+0,0.0,0.0,0.0,0.0,real,5,fedshield,bot-iot
+1,0.0,0.0,2500000.0,1800000.0,real,5,fedshield,bot-iot
+2,0.0,0.0,5000000.0,3600000.0,real,5,fedshield,bot-iot
+3,0.0,0.0,7500000.0,5400000.0,real,5,fedshield,bot-iot
+4,0.0,0.0,10000000.0,7200000.0,real,5,fedshield,bot-iot
+5,0.0,0.0,12500000.0,9000000.0,real,5,fedshield,bot-iot

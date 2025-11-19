@@ -1,0 +1,7 @@
+file,dataset,algo,alpha,clients,round_at_0.90,commMB_at_0.90
+cicids_fedavg_a01_c05.csv,cicids2017,fedavg,0.1,5,,
+cicids_fedavg_a01_c10.csv,cicids2017,fedavg,0.1,10,,
+cicids_fedavg_a03_c10.csv,cicids2017,fedavg,0.3,10,,
+cicids_fedshield_a01_c05.csv,cicids2017,fedshield,0.1,5,47.0,202.1
+cicids_fedshield_a01_c10.csv,cicids2017,fedshield,0.1,10,47.0,202.1
+cicids_fedshield_a03_c10.csv,cicids2017,fedshield,0.3,10,47.0,202.1
